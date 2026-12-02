@@ -24,7 +24,6 @@ I build things that solve real problems: a WhatsApp booking bot for a barbershop
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-FA7343?style=flat&logo=swift&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-CC785C?style=flat&logo=anthropic&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
@@ -59,7 +58,6 @@ Browser-based GitHub repository dependency graph visualizer. Parses repos and re
 
 - Digital Payments Support Specialist at Accepta Payments, San Juan PR
 - Open to full-time software development roles (remote-first)
-- Going deep on AI-native development with Swift, TypeScript, and the Anthropic API
 - B.S. Computer Science, Universidad de Puerto Rico Bayamon, 2026
 
 ---
